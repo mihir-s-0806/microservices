@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: RatingService
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/rating_db
+#      database:
+
+server:
+  port: 8083
